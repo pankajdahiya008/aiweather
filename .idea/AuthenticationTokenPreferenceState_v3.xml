@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AuthenticationTokenPreferenceState">
+    <option name="authTokenMap">
+      <map>
+        <entry key="aiweather" value="eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IlpFbHVmOHRtTWplZEY5ZWlHZDJzaC9XKy8xST0ifQ.eyJ0eXBlIjoiYXQiLCJjbGllbnRJZCI6ImI5N2ZiZWY3LWNhZDktNGU1Ni05ODUwLTM5ZTg2YzhmZGY2MSIsInJlcXVlc3RlZENsaWVudElkIjoiYjk3ZmJlZjctY2FkOS00ZTU2LTk4NTAtMzllODZjOGZkZjYxIiwicHJvdmlkZXJJZCI6InB1YmxpY2lzLWdyb3VwZS1tc2Z0IiwiaWRwIjoibXNmdCIsImlzcyI6Imh0dHBzOi8vc2FwaWVudGFpcHJvZHVjdHMuY29tIiwicm9sZXMiOlsidXNlciJdLCJqdGkiOiI2T3AxTGxJcFk1IiwiaW5kdXN0cnkiOiI0NTNkOWZhZS1mNjNjLTRlOTQtODIxZS0wNzJkNDc0MDg5NmEiLCJVc2VySW5mbyI6eyJpZCI6ImU0MWU2ZTVjLWJkYTItNGIwMi1iYWNiLTdmMTM3NmJhZmMxZiIsImVtYWlsIjoicGFuQHB1YmxpY2lzZ3JvdXBlLm5ldCIsImRpc3BsYXlOYW1lIjoiUGFua2FqIC4ifSwiaWF0IjoxNzk2MjA3NjA4LCJleHAiOjE3OTYyMTg0MDh9.sdBX_V83JH51dx_Hv0wCWM7sI-hDgnykHYTddLS4vGWP4hSPPREBKNxdF_yJf3vayzAj7-K5Fmg9iYKkCsTIjTpfXfZ0asNUx3CD7IWQcZ_u-ip85qh05oQQDZVTf8gcBoke_W0C-4Me-0VUcD6aNC_S3RIRIGzs6h2CSiuKgdttdOyZhGGX2v4yiuiELnrNjkur6htDBGPxSOvP9fZvDMck_ZnnyOro7eOhAjxEXU3uUytbFC1wvyEjsWwXnfzOH-zfjaw67P5h1PWo-rl6bzPgBMreocqiEKF_Kjf6Q7ODM5yvQomTgQ32e6MlKWHXPkL_oli9ZNkAijypooIqIA" />
+      </map>
+    </option>
+    <option name="refreshTokenMap">
+      <map>
+        <entry key="aiweather" value="eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCIsImtpZCI6IlpFbHVmOHRtTWplZEY5ZWlHZDJzaC9XKy8xST0ifQ.eyJ0eXBlIjoicnQiLCJjbGllbnRJZCI6ImI5N2ZiZWY3LWNhZDktNGU1Ni05ODUwLTM5ZTg2YzhmZGY2MSIsInJlcXVlc3RlZENsaWVudElkIjoiYjk3ZmJlZjctY2FkOS00ZTU2LTk4NTAtMzllODZjOGZkZjYxIiwicHJvdmlkZXJJZCI6InB1YmxpY2lzLWdyb3VwZS1tc2Z0IiwiaWRwIjoibXNmdCIsImlzcyI6Imh0dHBzOi8vc2FwaWVudGFpcHJvZHVjdHMuY29tIiwicm9sZXMiOlsidXNlciJdLCJqdGkiOiI2T3AxTGxJcFk1IiwiaW5kdXN0cnkiOiI0NTNkOWZhZS1mNjNjLTRlOTQtODIxZS0wNzJkNDc0MDg5NmEiLCJVc2VySW5mbyI6eyJpZCI6ImU0MWU2ZTVjLWJkYTItNGIwMi1iYWNiLTdmMTM3NmJhZmMxZiIsImVtYWlsIjoicGFuQHB1YmxpY2lzZ3JvdXBlLm5ldCIsImRpc3BsYXlOYW1lIjoiUGFua2FqIC4ifSwiaWF0IjoxNzk2MjA3NjA4LCJleHAiOjE3OTYzODA0MDh9.OUHjl22p9lVK3CYeu-jAcUaOppxoNYUDNzFT1Bytv8ckM723oENGVv1_EgrIfts3rbE3dpSRQHtqwFloEcubWkVp1nJwSKMzVHgy9Wm_tRUYlpgDOK49BFJ2w_DNC1cjTP0SDl3h6gFBD3-H_R69LB4QIvffIwPk_6C2LsA8HoNBAxGtBp-xa5E7QnF8lldREiE-5UNriaMkEYH1tOy6AANsfVE_km4GIJDDDDu6ECUGi8QE3dzs7VirrXc9XZzXyxPNDJrIu3tsNggM5BL491wXUANnbsCos5aeNo7IqdudsuQ1B6UdfLw2lZGu0J65H1QnC7xDO-odlYOOIK_H7w" />
+      </map>
+    </option>
+    <option name="timeWhenAuthTokenWasLastUpdated">
+      <map>
+        <entry key="aiweather" value="1796207617934" />
+      </map>
+    </option>
+    <option name="workSpaceIdMap">
+      <map>
+        <entry key="aiweather" value="6e5756eb-d7e2-4d80-ad07-9d7a51600d85" />
+      </map>
+    </option>
+    <option name="projectIdMap">
+      <map>
+        <entry key="aiweather" value="fa8121c4-e2fc-48f1-9478-8949c04e13cc" />
+      </map>
+    </option>
+    <option name="clientIdMap">
+      <map>
+        <entry key="aiweather" value="b97fbef7-cad9-4e56-9850-39e86c8fdf61" />
+      </map>
+    </option>
+  </component>
+</project>

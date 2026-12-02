@@ -1,0 +1,1080 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="SymbolSearchPersistentStateComponent">
+    <option name="entries">
+      <map>
+        <entry key="$PROJECT_DIR$/.agent/agent_skills_cache.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796207729073" />
+                  <option name="hash" value="149111" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/.slingshot/memory.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796132338358" />
+                  <option name="hash" value="-2087350445" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/.slingshot/project-cache.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796207621487" />
+                  <option name="hash" value="1096236436" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/.slingshot/prompts-cache.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796207717273" />
+                  <option name="hash" value="149111" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/.slingshot/skills_cache.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796207729071" />
+                  <option name="hash" value="1967169951" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/.slingshot/workflow-cache.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796207621212" />
+                  <option name="hash" value="337864507" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/frontend/package.json">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796132209705" />
+                  <option name="hash" value="-173747118" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/frontend/src/styles.css">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796131604307" />
+                  <option name="hash" value="-297145295" />
+                </FileMeta>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/org/example/Main.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796131447940" />
+                  <option name="hash" value="874934359" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="Main" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/Main.java" />
+                    <option name="startLine" value="6" />
+                    <option name="endLine" value="11" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="main" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/Main.java" />
+                    <option name="startLine" value="8" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="10" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherController.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796131545221" />
+                  <option name="hash" value="-468300249" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="WeatherController" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherController.java" />
+                    <option name="startLine" value="15" />
+                    <option name="endLine" value="38" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="weatherService" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherController.java" />
+                    <option name="startLine" value="19" />
+                    <option name="startCharacter" value="33" />
+                    <option name="endLine" value="19" />
+                    <option name="endCharacter" value="47" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="WeatherController" />
+                    <option name="kind" value="CONSTRUCTOR" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherController.java" />
+                    <option name="startLine" value="21" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="23" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="forecast" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherController.java" />
+                    <option name="startLine" value="25" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="32" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="normalizedCity" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherController.java" />
+                    <option name="startLine" value="27" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="27" />
+                    <option name="endCharacter" value="43" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="handleWeatherException" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherController.java" />
+                    <option name="startLine" value="34" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="37" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796131447942" />
+                  <option name="hash" value="1693011255" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="WeatherService" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="18" />
+                    <option name="endLine" value="82" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="GEOCODING_URL" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="20" />
+                    <option name="startCharacter" value="32" />
+                    <option name="endLine" value="20" />
+                    <option name="endCharacter" value="136" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="FORECAST_URL" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="21" />
+                    <option name="startCharacter" value="32" />
+                    <option name="endLine" value="21" />
+                    <option name="endCharacter" value="467" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="httpClient" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="23" />
+                    <option name="startCharacter" value="29" />
+                    <option name="endLine" value="23" />
+                    <option name="endCharacter" value="111" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="objectMapper" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="24" />
+                    <option name="startCharacter" value="31" />
+                    <option name="endLine" value="24" />
+                    <option name="endCharacter" value="43" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="WeatherService" />
+                    <option name="kind" value="CONSTRUCTOR" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="26" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="28" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getForecast" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="30" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="62" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="location" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="32" />
+                    <option name="startCharacter" value="21" />
+                    <option name="endLine" value="32" />
+                    <option name="endCharacter" value="113" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="results" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="33" />
+                    <option name="startCharacter" value="21" />
+                    <option name="endLine" value="33" />
+                    <option name="endCharacter" value="55" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="place" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="38" />
+                    <option name="startCharacter" value="21" />
+                    <option name="endLine" value="38" />
+                    <option name="endCharacter" value="43" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="forecastUrl" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="39" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="39" />
+                    <option name="endCharacter" value="126" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="forecast" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="40" />
+                    <option name="startCharacter" value="21" />
+                    <option name="endLine" value="40" />
+                    <option name="endCharacter" value="52" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="42" />
+                    <option name="startCharacter" value="32" />
+                    <option name="endLine" value="42" />
+                    <option name="endCharacter" value="64" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="getJson" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="64" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="75" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="request" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="65" />
+                    <option name="startCharacter" value="20" />
+                    <option name="endLine" value="69" />
+                    <option name="endCharacter" value="24" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="70" />
+                    <option name="startCharacter" value="29" />
+                    <option name="endLine" value="70" />
+                    <option name="endCharacter" value="102" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="WeatherException" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="77" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="81" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="WeatherException" />
+                    <option name="kind" value="CONSTRUCTOR" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/main/java/org/example/weather/WeatherService.java" />
+                    <option name="startLine" value="78" />
+                    <option name="startCharacter" value="8" />
+                    <option name="endLine" value="80" />
+                    <option name="endCharacter" value="9" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796131688000" />
+                  <option name="hash" value="1769253020" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="WeatherControllerTest" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="21" />
+                    <option name="endLine" value="133" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="weatherService" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="25" />
+                    <option name="startCharacter" value="27" />
+                    <option name="endLine" value="25" />
+                    <option name="endCharacter" value="41" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldTrimCityBeforeRequestingForecast" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="28" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="38" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="forecast" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="30" />
+                    <option name="startCharacter" value="28" />
+                    <option name="endLine" value="30" />
+                    <option name="endCharacter" value="74" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="controller" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="32" />
+                    <option name="startCharacter" value="26" />
+                    <option name="endLine" value="32" />
+                    <option name="endCharacter" value="76" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="result" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="34" />
+                    <option name="startCharacter" value="28" />
+                    <option name="endLine" value="34" />
+                    <option name="endCharacter" value="70" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldRejectCityShorterThanTwoCharacters" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="41" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="51" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="controller" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="43" />
+                    <option name="startCharacter" value="26" />
+                    <option name="endLine" value="43" />
+                    <option name="endCharacter" value="76" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="exception" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="45" />
+                    <option name="startCharacter" value="32" />
+                    <option name="endLine" value="46" />
+                    <option name="endCharacter" value="49" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldRejectBlankCity" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="54" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="63" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="controller" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="56" />
+                    <option name="startCharacter" value="26" />
+                    <option name="endLine" value="56" />
+                    <option name="endCharacter" value="76" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="exception" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="58" />
+                    <option name="startCharacter" value="32" />
+                    <option name="endLine" value="59" />
+                    <option name="endCharacter" value="49" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldAcceptCityWithExactlyTwoCharacters" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="66" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="74" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="forecast" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="68" />
+                    <option name="startCharacter" value="28" />
+                    <option name="endLine" value="68" />
+                    <option name="endCharacter" value="63" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="controller" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="70" />
+                    <option name="startCharacter" value="26" />
+                    <option name="endLine" value="70" />
+                    <option name="endCharacter" value="76" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldAcceptCityWithExactlyEightyCharacters" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="77" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="85" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="city" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="79" />
+                    <option name="startCharacter" value="15" />
+                    <option name="endLine" value="79" />
+                    <option name="endCharacter" value="36" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="controller" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="81" />
+                    <option name="startCharacter" value="26" />
+                    <option name="endLine" value="81" />
+                    <option name="endCharacter" value="76" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldRejectCityLongerThanEightyCharacters" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="90" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="99" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="controller" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="92" />
+                    <option name="startCharacter" value="26" />
+                    <option name="endLine" value="92" />
+                    <option name="endCharacter" value="76" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="exception" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="94" />
+                    <option name="startCharacter" value="32" />
+                    <option name="endLine" value="95" />
+                    <option name="endCharacter" value="58" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldRejectMissingCityRequestParameter" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="104" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="119" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="validator" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="106" />
+                    <option name="startCharacter" value="34" />
+                    <option name="endLine" value="106" />
+                    <option name="endCharacter" value="77" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="mvc" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="109" />
+                    <option name="startCharacter" value="20" />
+                    <option name="endLine" value="111" />
+                    <option name="endCharacter" value="28" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldHandleWeatherServiceException" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="124" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="132" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="exception" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="126" />
+                    <option name="startCharacter" value="40" />
+                    <option name="endLine" value="127" />
+                    <option name="endCharacter" value="75" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="controller" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherControllerTest.java" />
+                    <option name="startLine" value="128" />
+                    <option name="startCharacter" value="26" />
+                    <option name="endLine" value="128" />
+                    <option name="endCharacter" value="76" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+        <entry key="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java">
+          <value>
+            <FileEntry>
+              <option name="meta">
+                <FileMeta>
+                  <option name="timeStamp" value="1796131947455" />
+                  <option name="hash" value="-895509189" />
+                </FileMeta>
+              </option>
+              <option name="records">
+                <list>
+                  <SymbolRecordBean>
+                    <option name="name" value="WeatherServiceTest" />
+                    <option name="kind" value="CLASS" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="19" />
+                    <option name="endLine" value="133" />
+                    <option name="endCharacter" value="1" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="objectMapper" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="20" />
+                    <option name="startCharacter" value="31" />
+                    <option name="endLine" value="20" />
+                    <option name="endCharacter" value="64" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="clearInterruptFlag" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="22" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="25" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldBuildForecastResponseFromProviderPayloads" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="28" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="45" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="client" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="30" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="30" />
+                    <option name="endCharacter" value="58" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="geocoding" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="31" />
+                    <option name="startCharacter" value="29" />
+                    <option name="endLine" value="33" />
+                    <option name="endCharacter" value="20" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="forecast" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="34" />
+                    <option name="startCharacter" value="29" />
+                    <option name="endLine" value="36" />
+                    <option name="endCharacter" value="20" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="service" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="38" />
+                    <option name="startCharacter" value="23" />
+                    <option name="endLine" value="38" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="result" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="40" />
+                    <option name="startCharacter" value="28" />
+                    <option name="endLine" value="40" />
+                    <option name="endCharacter" value="70" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldRejectCityWhenGeocodingReturnsNoResults" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="48" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="59" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="client" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="50" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="50" />
+                    <option name="endCharacter" value="58" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="geocoding" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="51" />
+                    <option name="startCharacter" value="29" />
+                    <option name="endLine" value="51" />
+                    <option name="endCharacter" value="74" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="service" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="53" />
+                    <option name="startCharacter" value="23" />
+                    <option name="endLine" value="53" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="exception" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="55" />
+                    <option name="startCharacter" value="40" />
+                    <option name="endLine" value="56" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldTranslateProviderHttpError" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="62" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="73" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="client" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="64" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="64" />
+                    <option name="endCharacter" value="58" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="failedResponse" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="65" />
+                    <option name="startCharacter" value="29" />
+                    <option name="endLine" value="65" />
+                    <option name="endCharacter" value="65" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="service" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="67" />
+                    <option name="startCharacter" value="23" />
+                    <option name="endLine" value="67" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="exception" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="69" />
+                    <option name="startCharacter" value="40" />
+                    <option name="endLine" value="70" />
+                    <option name="endCharacter" value="52" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldTranslateIoFailure" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="76" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="86" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="client" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="78" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="78" />
+                    <option name="endCharacter" value="58" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="service" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="80" />
+                    <option name="startCharacter" value="23" />
+                    <option name="endLine" value="80" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="exception" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="82" />
+                    <option name="startCharacter" value="40" />
+                    <option name="endLine" value="83" />
+                    <option name="endCharacter" value="52" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldRestoreInterruptFlagWhenHttpRequestIsInterrupted" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="89" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="100" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="client" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="91" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="91" />
+                    <option name="endCharacter" value="58" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="service" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="93" />
+                    <option name="startCharacter" value="23" />
+                    <option name="endLine" value="93" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="exception" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="95" />
+                    <option name="startCharacter" value="40" />
+                    <option name="endLine" value="96" />
+                    <option name="endCharacter" value="52" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="shouldTranslateMalformedProviderJson" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="105" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="116" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="client" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="107" />
+                    <option name="startCharacter" value="19" />
+                    <option name="endLine" value="107" />
+                    <option name="endCharacter" value="58" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="malformedResponse" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="108" />
+                    <option name="startCharacter" value="29" />
+                    <option name="endLine" value="108" />
+                    <option name="endCharacter" value="74" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="service" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="110" />
+                    <option name="startCharacter" value="23" />
+                    <option name="endLine" value="110" />
+                    <option name="endCharacter" value="53" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="exception" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="112" />
+                    <option name="startCharacter" value="40" />
+                    <option name="endLine" value="113" />
+                    <option name="endCharacter" value="52" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="serviceUsing" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="118" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="124" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="service" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="119" />
+                    <option name="startCharacter" value="23" />
+                    <option name="endLine" value="119" />
+                    <option name="endCharacter" value="65" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="field" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="120" />
+                    <option name="startCharacter" value="14" />
+                    <option name="endLine" value="120" />
+                    <option name="endCharacter" value="73" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="METHOD" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="126" />
+                    <option name="startCharacter" value="4" />
+                    <option name="endLine" value="132" />
+                    <option name="endCharacter" value="5" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                  <SymbolRecordBean>
+                    <option name="name" value="response" />
+                    <option name="kind" value="VARIABLE" />
+                    <option name="filePath" value="$PROJECT_DIR$/src/test/java/org/example/weather/WeatherServiceTest.java" />
+                    <option name="startLine" value="128" />
+                    <option name="startCharacter" value="29" />
+                    <option name="endLine" value="128" />
+                    <option name="endCharacter" value="72" />
+                    <option name="language" value="java" />
+                  </SymbolRecordBean>
+                </list>
+              </option>
+            </FileEntry>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

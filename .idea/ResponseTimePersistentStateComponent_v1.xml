@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ResponseTimePersistentStateComponent">
+    <option name="messageResponseTime">
+      <map>
+        <entry key="0f4891ea-0dcf-41af-a73b-a62c89c4f5d0" value="49.018" />
+        <entry key="1f515141-9ec7-4dc5-9cc7-35c6b1b05b3e" value="26.931" />
+        <entry key="3f511bda-cfb2-4f11-beae-cacdac439deb" value="2.717" />
+        <entry key="531d6abc-12a7-4351-9af1-e2b73da98fe0" value="11.488" />
+        <entry key="556a16a4-19ad-4bea-9b2b-a93f89a58b1e" value="21.4" />
+        <entry key="6d366ce3-6a38-4235-a7f5-787e29f2a59f" value="96.108" />
+        <entry key="843750d7-2a9f-49df-9203-8e3f60d980b1" value="19.541" />
+        <entry key="bcf3bb4f-2c33-499c-99cd-b06352bc2423" value="34.23" />
+        <entry key="ccd07629-b0af-4142-852f-627c1da490f6" value="109.482" />
+        <entry key="ef01c7b8-f0e9-4ec1-8369-ff58d53296ee" value="200.903" />
+      </map>
+    </option>
+    <option name="messageTokenUsageJson">
+      <map>
+        <entry key="0f4891ea-0dcf-41af-a73b-a62c89c4f5d0" value="{&quot;contextWindow&quot;:0,&quot;contextRemainingPercentage&quot;:0.0,&quot;tokensUsed&quot;:412670,&quot;costIncurredInDollars&quot;:0.017155584,&quot;inputTokensUsed&quot;:75672,&quot;outputTokensUsed&quot;:2280,&quot;cacheReadTokens&quot;:334718,&quot;cacheWriteTokens&quot;:0}" />
+        <entry key="1f515141-9ec7-4dc5-9cc7-35c6b1b05b3e" value="{&quot;contextWindow&quot;:0,&quot;contextRemainingPercentage&quot;:0.0,&quot;tokensUsed&quot;:280128,&quot;costIncurredInDollars&quot;:0.0122688,&quot;inputTokensUsed&quot;:59076,&quot;outputTokensUsed&quot;:804,&quot;cacheReadTokens&quot;:220248,&quot;cacheWriteTokens&quot;:0}" />
+        <entry key="3f511bda-cfb2-4f11-beae-cacdac439deb" value="{&quot;contextWindow&quot;:0,&quot;contextRemainingPercentage&quot;:0.0,&quot;tokensUsed&quot;:17337,&quot;costIncurredInDollars&quot;:0.003362304,&quot;inputTokensUsed&quot;:17302,&quot;outputTokensUsed&quot;:35,&quot;cacheReadTokens&quot;:0,&quot;cacheWriteTokens&quot;:0}" />
+        <entry key="531d6abc-12a7-4351-9af1-e2b73da98fe0" value="{&quot;contextWindow&quot;:0,&quot;contextRemainingPercentage&quot;:0.0,&quot;tokensUsed&quot;:60895,&quot;costIncurredInDollars&quot;:8.772480000000001E-4,&quot;inputTokensUsed&quot;:801,&quot;outputTokensUsed&quot;:628,&quot;cacheReadTokens&quot;:59466,&quot;cacheWriteTokens&quot;:0}" />
+        <entry key="556a16a4-19ad-4bea-9b2b-a93f89a58b1e" value="{&quot;contextWindow&quot;:0,&quot;contextRemainingPercentage&quot;:0.0,&quot;tokensUsed&quot;:62328,&quot;costIncurredInDollars&quot;:0.0015185280000000001,&quot;inputTokensUsed&quot;:895,&quot;outputTokensUsed&quot;:1169,&quot;cacheReadTokens&quot;:60264,&quot;cacheWriteTokens&quot;:0}" />
+        <entry key="6d366ce3-6a38-4235-a7f5-787e29f2a59f" value="{&quot;contextWindow&quot;:0,&quot;contextRemainingPercentage&quot;:0.0,&quot;tokensUsed&quot;:311814,&quot;costIncurredInDollars&quot;:0.016128576,&quot;inputTokensUsed&quot;:58533,&quot;outputTokensUsed&quot;:4245,&quot;cacheReadTokens&quot;:249036,&quot;cacheWriteTokens&quot;:0}" />
+        <entry key="843750d7-2a9f-49df-9203-8e3f60d980b1" value="{&quot;contextWindow&quot;:0,&quot;contextRemainingPercentage&quot;:0.0,&quot;tokensUsed&quot;:301743,&quot;costIncurredInDollars&quot;:0.013244352000000001,&quot;inputTokensUsed&quot;:65861,&quot;outputTokensUsed&quot;:520,&quot;cacheReadTokens&quot;:235362,&quot;cacheWriteTokens&quot;:0}" />
+        <entry key="bcf3bb4f-2c33-499c-99cd-b06352bc2423" value="{&quot;contextWindow&quot;:0,&quot;contextRemainingPercentage&quot;:0.0,&quot;tokensUsed&quot;:276937,&quot;costIncurredInDollars&quot;:0.01391136,&quot;inputTokensUsed&quot;:64919,&quot;outputTokensUsed&quot;:1256,&quot;cacheReadTokens&quot;:210762,&quot;cacheWriteTokens&quot;:0}" />
+        <entry key="ccd07629-b0af-4142-852f-627c1da490f6" value="{&quot;contextWindow&quot;:0,&quot;contextRemainingPercentage&quot;:0.0,&quot;tokensUsed&quot;:255283,&quot;costIncurredInDollars&quot;:0.017326464,&quot;inputTokensUsed&quot;:58976,&quot;outputTokensUsed&quot;:5211,&quot;cacheReadTokens&quot;:191096,&quot;cacheWriteTokens&quot;:0}" />
+        <entry key="ef01c7b8-f0e9-4ec1-8369-ff58d53296ee" value="{&quot;contextWindow&quot;:0,&quot;contextRemainingPercentage&quot;:0.0,&quot;tokensUsed&quot;:680082,&quot;costIncurredInDollars&quot;:0.04023705600000001,&quot;inputTokensUsed&quot;:124998,&quot;outputTokensUsed&quot;:14095,&quot;cacheReadTokens&quot;:540989,&quot;cacheWriteTokens&quot;:0}" />
+      </map>
+    </option>
+  </component>
+</project>

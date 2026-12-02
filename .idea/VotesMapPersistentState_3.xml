@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="VotesMapPersistentState">
+    <option name="votesMap">
+      <map>
+        <entry key="0f4891ea-0dcf-41af-a73b-a62c89c4f5d0">
+          <value>
+            <VoteCacheDTO>
+              <option name="voteTime" value="2026-12-01T13:30:39.945960Z" />
+            </VoteCacheDTO>
+          </value>
+        </entry>
+        <entry key="1f515141-9ec7-4dc5-9cc7-35c6b1b05b3e">
+          <value>
+            <VoteCacheDTO>
+              <option name="voteTime" value="2026-12-01T13:36:33.918095Z" />
+            </VoteCacheDTO>
+          </value>
+        </entry>
+        <entry key="3f511bda-cfb2-4f11-beae-cacdac439deb">
+          <value>
+            <VoteCacheDTO>
+              <option name="voteTime" value="2026-12-02T10:33:39.984526Z" />
+            </VoteCacheDTO>
+          </value>
+        </entry>
+        <entry key="531d6abc-12a7-4351-9af1-e2b73da98fe0">
+          <value>
+            <VoteCacheDTO>
+              <option name="voteTime" value="2026-12-01T13:43:13.077427Z" />
+            </VoteCacheDTO>
+          </value>
+        </entry>
+        <entry key="556a16a4-19ad-4bea-9b2b-a93f89a58b1e">
+          <value>
+            <VoteCacheDTO>
+              <option name="voteTime" value="2026-12-01T13:45:30.454550Z" />
+            </VoteCacheDTO>
+          </value>
+        </entry>
+        <entry key="6d366ce3-6a38-4235-a7f5-787e29f2a59f">
+          <value>
+            <VoteCacheDTO>
+              <option name="voteTime" value="2026-12-02T10:34:04.223775Z" />
+            </VoteCacheDTO>
+          </value>
+        </entry>
+        <entry key="843750d7-2a9f-49df-9203-8e3f60d980b1">
+          <value>
+            <VoteCacheDTO>
+              <option name="voteTime" value="2026-12-01T13:38:42.431247Z" />
+            </VoteCacheDTO>
+          </value>
+        </entry>
+        <entry key="bcf3bb4f-2c33-499c-99cd-b06352bc2423">
+          <value>
+            <VoteCacheDTO>
+              <option name="voteTime" value="2026-12-01T13:32:05.124532Z" />
+            </VoteCacheDTO>
+          </value>
+        </entry>
+        <entry key="ccd07629-b0af-4142-852f-627c1da490f6">
+          <value>
+            <VoteCacheDTO>
+              <option name="voteTime" value="2026-12-01T13:22:30.118781Z" />
+            </VoteCacheDTO>
+          </value>
+        </entry>
+        <entry key="ef01c7b8-f0e9-4ec1-8369-ff58d53296ee">
+          <value>
+            <VoteCacheDTO>
+              <option name="voteTime" value="2026-12-01T13:25:24.090878Z" />
+            </VoteCacheDTO>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

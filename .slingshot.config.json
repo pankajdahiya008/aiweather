@@ -1,0 +1,48 @@
+{
+  "project": {
+    "name": "aiweather",
+    "description": "Full-stack weather prediction app with a Spring Boot API and React dashboard",
+    "backend": {
+      "language": "java",
+      "version": "21",
+      "framework": "spring-boot",
+      "buildCommand": "mvn test",
+      "sourceRoot": "src/main/java",
+      "testRoot": "src/test/java"
+    },
+    "frontend": {
+      "language": "javascript",
+      "framework": "react",
+      "bundler": "vite",
+      "nodeVersion": "18.20.8",
+      "buildCommand": "npm run build",
+      "workingDirectory": "frontend"
+    }
+  },
+  "context": {
+    "include": [
+      "src/main/java/**/*.java",
+      "src/test/java/**/*.java",
+      "frontend/src/**/*.{js,jsx,css}",
+      "pom.xml",
+      "frontend/package.json",
+      "slingshot-guidelines.md"
+    ],
+    "exclude": [
+      "node_modules/**",
+      "target/**",
+      "frontend/dist/**",
+      "coverage/**",
+      ".git/**"
+    ]
+  },
+  "promptDirectories": [".slingshot/prompts"],
+  "skillDirectories": [".slingshot/skills"],
+  "hooks": {
+    "onSave": ".slingshot/hooks/on-save.sh"
+  },
+  "usageReporting": {
+    "reportFile": "slingshot-usage-report.html",
+    "screenshotFile": "slingshot-usage-report.png"
+  }
+}

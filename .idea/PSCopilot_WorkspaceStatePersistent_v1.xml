@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="PSCopilot_WorkspaceStatePersistent">
+    <option name="workspaceCategories">
+      <map>
+        <entry key="AgentChangesTracking">
+          <value>
+            <map>
+              <entry key="aiweather" value="6365c535-a4f4-4c51-b308-fcf6e91c7f3d_aiweather" />
+            </map>
+          </value>
+        </entry>
+        <entry key="AgentMemoryWorkspaceIdentifier">
+          <value>
+            <map>
+              <entry key="aiweather" value="6f8c3b8e-d8df-4f37-a79c-b4846e9999cd_aiweather" />
+            </map>
+          </value>
+        </entry>
+        <entry key="FileSummarization">
+          <value>
+            <map />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

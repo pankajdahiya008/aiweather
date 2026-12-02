@@ -1,0 +1,26 @@
+# Dependencies and build output
+node_modules/
+frontend/dist/
+target/
+coverage/
+
+# IDE and OS metadata
+.idea/
+.vscode/
+.DS_Store
+
+# VCS and local Slingshot caches
+.git/
+.slingshot/*-cache.json
+.slingshot/memory.json
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs and generated reports
+*.log
+surefire-reports/
